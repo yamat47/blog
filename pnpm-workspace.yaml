@@ -2,3 +2,8 @@
 # package, published from its owner's repository, so a new version of it is installed at once.
 minimumReleaseAgeExclude:
   - "@yamat47/pylon"
+
+# svgo 4.1.0, which astro brings, and css-select 6, which svgo brings, both ask for css-what ^7,
+# and css-what below 8.1.0 has published advisories. Remove this when svgo asks for css-what 8.
+overrides:
+  css-what: ^8.1.0
