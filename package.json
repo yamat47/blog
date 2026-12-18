@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.5.0",
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^7.1.10",
     "@yamat47/pylon": "^0.4.0",
     "astro": "^7.5.0",
     "pagefind": "^1.6.0",
