@@ -196,8 +196,8 @@ importers:
         specifier: ^7.1.10
         version: 7.1.10(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
       '@yamat47/pylon':
-        specifier: ^0.4.0
-        version: 0.4.0(react@19.3.1)
+        specifier: ^0.4.1
+        version: 0.4.1(react@19.3.1)
       astro:
         specifier: ^7.5.2
         version: 7.5.2(@types/node@26.6.12)(yaml@2.9.1)
@@ -579,11 +579,11 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fontsource-variable/inter@5.3.0':
-    resolution: {integrity: sha512-OupL48va4JNofb97w6NYeF9S7W/kHNKM0Er8Dem5nqi4jeOLrVJDoE8tZEpnMJmtkvNbB1EIPPwHcdkF6b1oUA==}
+  '@fontsource-variable/inter@5.3.2':
+    resolution: {integrity: sha512-uCZvVMkXSHx/ZIfx4ahVFFH1iyI+Lm2utPI5X12NXXfoAjWBm50tC6N9clm5vBrAl0Fm0sa5Vrnr1qYGcEs67A==}
 
-  '@fontsource-variable/noto-sans-jp@5.3.1':
-    resolution: {integrity: sha512-/anGvJFc5y36f8DJ+3TSh2+KAvaRLA9PaLUMvneeY5s4j8m+8X4F3lE/sjTuG9YI5BX4sykvCk4TuJMG7ecMRQ==}
+  '@fontsource-variable/noto-sans-jp@5.3.2':
+    resolution: {integrity: sha512-cTSTDvPrhRmsn1Ks55chkQ364Tem6a0MVrFhgscMPf62CP6+vK27s3mLSZMyB0hwte7HafZ+g1EBtltPZGaJIA==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -1174,8 +1174,8 @@ packages:
   '@vscode/l10n@0.0.18':
     resolution: {integrity: sha512-KYSIHVmslkaCDyw013pphY+d7x1qV8IZupYfeIfzNA+nsaWHbn5uPuQRvdRFsa9zFzGeudPuoGoZ1Op4jrJXIQ==}
 
-  '@yamat47/pylon@0.4.0':
-    resolution: {integrity: sha512-In6k+nxOcOaqk6ZKc3rtPWYejlWHUWpVDnCYHdtdLHbUMC9XAT4VOFMc2k5+NB7taiGBTdLr2MP7BOXbbn6d/A==}
+  '@yamat47/pylon@0.4.1':
+    resolution: {integrity: sha512-ktQbVWbO31F1ftoysxAYe8mGNYZWVucdaOP3fCY1IIqU9nrjZoOtpTVoOZO3x6d8KwbGWtR5uoGKwC6AEwGnug==}
     peerDependencies:
       react: ^19.0.0
 
@@ -2521,9 +2521,9 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@fontsource-variable/inter@5.3.0': {}
+  '@fontsource-variable/inter@5.3.2': {}
 
-  '@fontsource-variable/noto-sans-jp@5.3.1': {}
+  '@fontsource-variable/noto-sans-jp@5.3.2': {}
 
   '@img/colour@1.1.0': {}
 
@@ -2965,10 +2965,10 @@ snapshots:
 
   '@vscode/l10n@0.0.18': {}
 
-  '@yamat47/pylon@0.4.0(react@19.3.1)':
+  '@yamat47/pylon@0.4.1(react@19.3.1)':
     dependencies:
-      '@fontsource-variable/inter': 5.3.0
-      '@fontsource-variable/noto-sans-jp': 5.3.1
+      '@fontsource-variable/inter': 5.3.2
+      '@fontsource-variable/noto-sans-jp': 5.3.2
       react: 19.3.1
 
   ajv-draft-04@1.0.0(ajv@8.20.0):
