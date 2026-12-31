@@ -11,6 +11,7 @@ const footerGroups = [
   {
     label: "リンク",
     links: [
+      { label: "me.yamat47.me", href: "https://me.yamat47.me/" },
       { label: "X", href: "https://x.com/yamat47" },
       { label: "GitHub", href: "https://github.com/yamat47" },
     ],
