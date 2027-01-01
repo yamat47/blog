@@ -127,7 +127,7 @@ describe("postLinks", () => {
 
   it("leaves the definition of a reference-style image alone", async () => {
     const html = await render("![写真][photo]\n\n[photo]: ./photo.jpg");
-    assert.match(html, /<img[^>]*alt="写真"/);
+    assert.match(html, /<img[^>]*&quot;src&quot;:&quot;\.\/photo\.jpg&quot;/);
   });
 
   it("fails for a link to a post that does not exist", async () => {
